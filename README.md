@@ -1,216 +1,117 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:111827,70:0F172A,100:00D9FF&height=180&section=header&text=Johan%20Cardona&fontSize=42&fontColor=E6EDF3&fontAlignY=38&desc=Software%20Developer%20%7C%20Ingeniería%20en%20Ciencias%20y%20Sistemas&descAlignY=58&descSize=17&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,40:0D1B2A,75:112A46,100:00D9FF&height=190&section=header&text=Johan%20Cardona&fontSize=44&fontColor=F0F6FC&fontAlignY=36&desc=Software%20Developer%20%7C%20Ingenier%C3%ADa%20en%20Ciencias%20y%20Sistemas&descAlignY=58&descSize=17&animation=fadeIn"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Estudiante+de+Ingeniería+en+Ciencias+y+Sistemas;Software+Developer;Desarrollo+Web+%7C+IA+%7C+Redes+%7C+Sistemas" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=720&lines=Software+Developer+%7C+USAC;Frontend+%26+Backend+Engineering;Sistemas+Operativos%2C+Redes+%26+Archivos;Explorando+Inteligencia+Artifical+%26+Cloud" />
 
-<br><br>
+<br>
 
-<strong>Guatemala, Ciudad de Guatemala</strong>
+[![Location](https://img.shields.io/badge/📍_Guatemala-Ciudad_de_Guatemala-0D1117?style=for-the-badge&labelColor=161B22&color=00D9FF)](#contacto)
+[![University](https://img.shields.io/badge/🎓_USAC-Ciencias_y_Sistemas-0D1117?style=for-the-badge&labelColor=161B22&color=38BDF8)](#sobre-mí)
+[![Focus](https://img.shields.io/badge/⚡_Focus-FullStack_%7C_Systems_%7C_AI-0D1117?style=for-the-badge&labelColor=161B22&color=00D9FF)](#algunos-de-mis-proyectos)
 
-<br><br>
+<br>
 
-Me gusta desarrollar soluciones de software, aprender nuevas tecnologías y trabajar en proyectos que abarcan desde desarrollo web hasta sistemas, redes e inteligencia artificial.
+> *"Construyendo soluciones de software confiables desde la lógica de bajo nivel y sistemas hasta aplicaciones web modernas e inteligencia artificial."*
 
 </div>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00D9FF,100:0D1117&height=3&section=header" width="100%"/>
+---
 
 ## Sobre mí
 
-<div align="center">
+Soy estudiante de **Ingeniería en Ciencias y Sistemas** en la **Universidad de San Carlos de Guatemala (USAC)** y **Software Developer** enfocado en crear software sólido, escalable y bien estructurado.
 
-<strong>Estudiante de Ingeniería en Ciencias y Sistemas</strong>
+- **Arquitectura y Web:** Desarrollo aplicaciones **Frontend y Backend** cuidando mantenibilidad, tipado y experiencia de usuario.
+- **Sistemas e Infraestructura:** Experiencia práctica en **Sistemas Operativos, Redes de Computadoras, Manejo de Archivos** y estructuras de bajo nivel.
+- **Crecimiento continuo:** Actualmente profundizando en **Inteligencia Artificial** y buenas prácticas de ingeniería de software.
 
-Universidad de San Carlos de Guatemala
+---
 
-<br>
+## Stack Tecnológico
 
-Interesado en el <strong>desarrollo de software</strong> y nuevas tecnologías.
+| Categoría | Tecnologías |
+| :--- | :--- |
+| **Lenguajes** | <img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,go&theme=dark" /> |
+| **Frontend & Backend** | <img src="https://skillicons.dev/icons?i=react,nodejs,html,css&theme=dark" /> |
+| **Bases de Datos** | <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" /> <img src="https://img.shields.io/badge/SQL%20Server-0D1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=00D9FF" /> |
+| **Herramientas & Entorno** | <img src="https://skillicons.dev/icons?i=git,github,linux,docker&theme=dark" /> |
 
-Experiencia académica desarrollando proyectos de <strong>Frontend, Backend, Redes y Sistemas Operativos</strong>.
-
-Actualmente explorando y ampliando mis conocimientos en <strong>Inteligencia Artificial</strong>.
-
-Siempre aprendiendo, desarrollando y mejorando mis habilidades como <strong>Software Developer</strong>.
-
-</div>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00D9FF,100:0D1117&height=3&section=header" width="100%"/>
-
-## Tecnologías
-
-### Lenguajes
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,go&theme=dark" />
-
-</div>
-
-<br>
-
-### Desarrollo Web
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,html,css&theme=dark" />
-
-</div>
-
-<br>
-
-### Bases de Datos
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/SQL%20Server-0D1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=00D9FF" />
-
-</div>
-
-<br>
-
-### Herramientas y tecnologías
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker&theme=dark" />
-
-</div>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00D9FF,100:0D1117&height=3&section=header" width="100%"/>
+---
 
 ## Algunos de mis proyectos
 
 <table>
-<tr>
-
-<td width="50%" valign="top">
-
-### Gestor de Inventario
-
-Sistema para la administración de un catálogo de productos e inventario, desarrollado utilizando **Node.js, TypeScript y React**.
-
-<br>
-
-<img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=node.js&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=00D9FF"/>
-
-</td>
-
-<td width="50%" valign="top">
-
-### Inteligencia Artificial
-
-Proyectos y prácticas desarrolladas en **Python** aplicando conceptos relacionados con Inteligencia Artificial.
-
-<br>
-
-<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-0D1117?style=flat-square&logoColor=00D9FF"/>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### Manejo e Implementación de Archivos
-
-Proyectos desarrollados en **Go** enfocados en estructuras de almacenamiento, manejo de archivos y conceptos relacionados con sistemas.
-
-<br>
-
-<img src="https://img.shields.io/badge/Go-0D1117?style=flat-square&logo=go&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/File_Systems-0D1117?style=flat-square&logoColor=00D9FF"/>
-
-</td>
-
-<td width="50%" valign="top">
-
-### Sistemas Operativos
-
-Prácticas y proyectos utilizando **C, Linux y Makefile**, trabajando conceptos de bajo nivel y administración de sistemas.
-
-<br>
-
-<img src="https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/Makefile-0D1117?style=flat-square&logoColor=00D9FF"/>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### Redes
-
-Proyectos académicos relacionados con **redes de computadoras, infraestructura y comunicación entre sistemas**.
-
-<br>
-
-<img src="https://img.shields.io/badge/Networking-0D1117?style=flat-square&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/Infrastructure-0D1117?style=flat-square&logoColor=00D9FF"/>
-
-</td>
-
-<td width="50%" valign="top">
-
-### Estructuras de Datos
-
-Implementación de estructuras de datos y algoritmos utilizando **C++**.
-
-<br>
-
-<img src="https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cplusplus&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/Data_Structures-0D1117?style=flat-square&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/Algorithms-0D1117?style=flat-square&logoColor=00D9FF"/>
-
-</td>
-
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 Gestor de Inventario</h3>
+      <p>Administración de catálogo de productos e inventario con arquitectura moderna y tipado estricto.</p>
+      <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=00D9FF"/>
+      <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=00D9FF"/>
+      <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=00D9FF"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Inteligencia Artificial</h3>
+      <p>Prácticas, modelos y experimentos en <strong>Python</strong> aplicados a resolución de problemas e IA.</p>
+      <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00D9FF"/>
+      <img src="https://img.shields.io/badge/AI_&_ML-0D1117?style=for-the-badge&logoColor=00D9FF"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗂️ Manejo e Implementación de Archivos</h3>
+      <p>Estructuras de almacenamiento, simulación y gestión de archivos de alto rendimiento en <strong>Go</strong>.</p>
+      <img src="https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=00D9FF"/>
+      <img src="https://img.shields.io/badge/File_Systems-0D1117?style=for-the-badge&logoColor=00D9FF"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐧 Sistemas Operativos</h3>
+      <p>Concurrencia, procesos y administración de recursos a bajo nivel sobre <strong>Linux</strong> con <strong>C</strong> y <strong>Makefile</strong>.</p>
+      <img src="https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=00D9FF"/>
+      <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00D9FF"/>
+      <img src="https://img.shields.io/badge/Makefile-0D1117?style=for-the-badge&logoColor=00D9FF"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Redes</h3>
+      <p>Diseño, análisis y comunicación entre sistemas, protocolos e infraestructura de red.</p>
+      <img src="https://img.shields.io/badge/Networking-0D1117?style=for-the-badge&logoColor=00D9FF"/>
+      <img src="https://img.shields.io/badge/Infrastructure-0D1117?style=for-the-badge&logoColor=00D9FF"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 Estructuras de Datos</h3>
+      <p>Implementación eficiente de estructuras de datos y algoritmos clásicos en <strong>C++</strong>.</p>
+      <img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00D9FF"/>
+      <img src="https://img.shields.io/badge/Algorithms-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00D9FF"/>
+    </td>
+  </tr>
 </table>
 
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00D9FF,100:0D1117&height=3&section=header" width="100%"/>
+---
 
 ## Contacto
 
 <div align="center">
 
-Puedes contactarme o conocer más sobre mi perfil profesional a través de:
+¿Tienes un proyecto, vacante o idea para colaborar? Escríbeme:
 
 <br><br>
 
 <a href="https://www.linkedin.com/in/johan-moises-cardona-rosales/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=161B22" />
 </a>
-
-  
-
+&nbsp;&nbsp;
 <a href="mailto:jmcr3108@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF" />
+  <img src="https://img.shields.io/badge/Email-jmcr3108@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF&labelColor=161B22" />
 </a>
+
+<br><br>
+
+<sub><b>Johan Cardona</b> · Ingeniería en Ciencias y Sistemas · <b>USAC</b> · Guatemala</sub>
 
 </div>
-
-`USAC` · `Ingeniería en Ciencias y Sistemas` · `Guatemala`
